@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">Nishonni top</string>
+
+    <string name="score_value_initial">Ball: 0</string>
+    <string name="time_value_initial">Vaqt: 30</string>
+
+    <string name="score_value">Ball: %1$d</string>
+    <string name="time_value">Vaqt: %1$d</string>
+
+    <string name="result">Natija: %1$d | Eng yaxshi: %2$d</string>
+
+    <string name="target">🎯</string>
+    <string name="start">Boshlash</string>
+    <string name="restart">Qayta o‘ynash</string>
+
+</resources>
